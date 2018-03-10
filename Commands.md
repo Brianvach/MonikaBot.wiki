@@ -1,0 +1,14 @@
+# Monika Bot Commands
+![Monika_Smiling](https://github.com/Brianvach/MonikaBot/blob/master/MonikaBot/Media/Monika.PNG)
+
+## Info
+`<3info`  
+This command provides information about the currently running bot.
+
+## Help
+`<3help`  
+This command provides a helpful message to provide links to users.
+
+## Delete
+`delete {num}`  
+This command deletes the previous `num` messages that were posted to the current channel. The messages that are created by this command are automatically deleted after another 10 seconds.
