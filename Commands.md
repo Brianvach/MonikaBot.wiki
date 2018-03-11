@@ -1,5 +1,5 @@
 # Monika Bot Commands
-![Monika_Smiling](https://github.com/Brianvach/MonikaBot/blob/master/MonikaBot/Media/Monika.PNG)
+![Monika_Smiling](https://github.com/Brianvach/MonikaBot/blob/master/MonikaBot/Media/Monika_Happy.PNG)
 
 ## Info
 `<3info`  
