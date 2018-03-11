@@ -10,5 +10,5 @@ This command provides information about the currently running bot.
 This command provides a helpful message to provide links to users.
 
 ## Delete
-`delete {num}`  
+`delete {num}` **Requires: ManageMessages**  
 This command deletes the previous `num` messages that were posted to the current channel. The messages that are created by this command are automatically deleted after another 10 seconds.
